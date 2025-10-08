@@ -17,5 +17,6 @@ java_test_suite(
         ":junit-jupiter-starter-bazel",
         artifact("org.junit.jupiter:junit-jupiter-api"),
         artifact("org.junit.jupiter:junit-jupiter-params"),
+        artifact("com.code-intelligence:jazzer-junit"),
     ],
 )
